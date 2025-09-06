@@ -1,0 +1,33 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="200" Width="300">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Etiqueta Usuario -->
+        <TextBlock Text="Usuario:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <!-- Campo Usuario -->
+        <TextBox Name="txtUsuario" Grid.Row="0" Grid.Column="1" Margin="0,0,0,10"/>
+
+        <!-- Etiqueta Contraseña -->
+        <TextBlock Text="Contraseña:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <!-- Campo Contraseña -->
+        <PasswordBox Name="txtContrasena" Grid.Row="1" Grid.Column="1" Margin="0,0,0,10"/>
+
+        <!-- Botón de Iniciar Sesión -->
+        <Button Content="Iniciar sesión" Grid.Row="2" Grid.ColumnSpan="2" HorizontalAlignment="Center" Padding="10,5" x:Name="BtnLogin" Click="BtnLogin_Click"/>
+    </Grid>
+</Window>
